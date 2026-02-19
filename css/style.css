@@ -1,0 +1,54 @@
+/* ========================================= */
+/* CUSTOM COLOR PALETTE */
+/* ========================================= */
+
+:root {
+    --primary-blue: #1f3c88;
+    --dark-blue: #142850;
+    --light-gray: #f4f6f9;
+    --medium-gray: #6c757d;
+    --black: #000000;
+    --white: #ffffff;
+}
+
+/* Navbar */
+.bg-primary-custom {
+    background-color: var(--primary-blue);
+}
+
+/* Buttons */
+.btn-primary-custom {
+    background-color: var(--primary-blue);
+    color: var(--white);
+    border: none;
+}
+
+.btn-primary-custom:hover {
+    background-color: var(--dark-blue);
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(
+            rgba(20, 40, 80, 0.85),
+            rgba(20, 40, 80, 0.85)
+        ),
+        url("../assets/hero-construction-DzVz8buQ.jpg") center/cover no-repeat;
+    height: 90vh;
+    margin-top: 70px;
+}
+
+/* Light background section */
+.bg-light-custom {
+    background-color: var(--light-gray);
+}
+
+/* Footer */
+.footer-custom {
+    background-color: var(--dark-blue);
+}
+
+/* Improve spacing on smaller screens */
+section {
+    scroll-margin-top: 90px;
+}
